@@ -735,9 +735,9 @@ const services = {
   /* ----- CGI ads for med spas ----- */
   cgiMedspa: {
     file: "cgi-ads-med-spa.html", crumb: "CGI Ads for Med Spas", parent: ["CGI Ads", "cgi-ads.html"], kicker: "Med spa ads",
-    title: "CGI & Video Ads for Med Spas | Reels That Book | Syed Mateen",
-    desc: "CGI and UGC style video ads for med spas by Syed Mateen: Botox, filler, facial and laser treatment reels for Instagram and TikTok, made without a shoot.",
-    h1: `Video ads for <span class="hl">med spas</span> that people stop for`,
+    title: "Instagram Ads & Reels for Med Spas That Book | Syed Mateen",
+    desc: "Instagram ads and Instagram Reels for med spas by Syed Mateen: CGI and UGC style video ads for Botox, filler, facial and laser treatments, made without a shoot.",
+    h1: `Instagram ads and reels for <span class="hl">med spas</span>`,
     lede: "Treatment reels, seasonal promos and before and after style ads for Instagram and TikTok. No filming day, no patient photos needed",
     service: "CGI and video ads for med spas", serviceType: "Video ad production", audience: "Med spas, aesthetic clinics and wellness clinics", og: "cgi-ads", cta: "Want ads like these for your med spa?",
     answer: "Syed Mateen makes CGI and UGC style video ads for med spas and aesthetic clinics: short vertical reels for Botox, fillers, facials, laser and body treatments, seasonal promos and before and after style ads that don't need patient photos. They are made for Instagram Reels, Stories, TikTok and Meta ads, without a filming day at the clinic.",
@@ -774,8 +774,8 @@ const services = {
   /* ----- CGI ads for skincare and beauty ----- */
   cgiSkincare: {
     file: "cgi-ads-skincare.html", crumb: "CGI Skincare Ads", parent: ["CGI Ads", "cgi-ads.html"], kicker: "Skincare and beauty",
-    title: "CGI Skincare & Beauty Product Ads | Syed Mateen",
-    desc: "CGI product ads for skincare, beauty, hair care and cosmetics brands by Syed Mateen: serums, creams and oils in water, splash and macro scenes. No studio.",
+    title: "CGI for Cosmetics, Skincare & Beauty Brands | Syed Mateen",
+    desc: "CGI for cosmetics, skincare, beauty and hair care brands by Syed Mateen: serums, creams and oils in water, splash and macro product ads. No studio.",
     h1: `CGI ads for <span class="hl">skincare and beauty</span> brands`,
     lede: "Serums, creams, oils and cosmetics in water, splash and macro scenes that would take a full studio day to film",
     service: "CGI product ads for skincare, beauty and hair care brands", serviceType: "CGI product ad production", audience: "Skincare, beauty, cosmetics and hair care brands", og: "cgi-ads", cta: "Want a CGI ad for your product?",
@@ -1111,9 +1111,9 @@ const services = {
   /* ----- n8n ----- */
   n8n: {
     file: "n8n-expert.html", crumb: "n8n Expert", parent: ["AI Automation", "ai-agents.html"], kicker: "n8n developer",
-    title: "Hire an n8n Expert: Workflows & AI Agents | Syed Mateen",
-    desc: "Syed Mateen is an n8n developer building production workflows and AI agents: ElevenLabs voice agents, HubSpot syncs, lead follow-up and content pipelines.",
-    h1: `Hire an n8n expert for workflows and <span class="hl">AI agents</span>`,
+    title: "Hire an n8n Expert & n8n Consultant: Workflows, AI Agents | Syed Mateen",
+    desc: "Hire an n8n expert and n8n consultant: Syed Mateen builds production n8n workflows and AI agents, including voice agents, HubSpot syncs, lead follow-up and content pipelines.",
+    h1: `Hire an n8n expert and consultant for workflows and <span class="hl">AI agents</span>`,
     lede: "Voice agents, lead follow-up, CRM syncs and content pipelines in n8n, with the logic and guardrails that keep them running when real data gets messy",
     service: "n8n workflow and AI agent development", serviceType: "n8n development", og: "ai-agents", cta: "Have a workflow in mind?",
     answer: "Syed Mateen is an n8n expert and freelance n8n developer who builds production n8n workflow automation and AI agents: voice booking agents with ElevenLabs, lead follow-up flows, CRM syncs with HubSpot, onboarding automations with Slack and pipelines that turn YouTube videos into Shorts. Each workflow is tested against real data and edge cases before it goes live.",

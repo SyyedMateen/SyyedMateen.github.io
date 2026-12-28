@@ -73,7 +73,7 @@ export default ({ sec, prose, svcCards, stepList, linkRows, card, esc, arrow, ad
   /* ----- guide: med spa reel ideas ----- */
   medspaIdeas: {
     file: "med-spa-instagram-reel-ideas.html", crumb: "Med Spa Reel Ideas", parent: ["CGI Ads", "cgi-ads.html"], kicker: "Guide",
-    title: "50 Med Spa Instagram Reel Ideas That Book Appointments (2027)",
+    title: "50 Instagram Reels for Med Spas: Ideas That Book Appointments (2027)",
     desc: "50 Instagram Reel and ad ideas for med spas: Botox, filler, facials, laser, education, trends and seasonal offers, plus how to keep ads within Meta's beauty ad rules.",
     h1: `50 med spa <span class="hl">reel ideas</span> that book appointments`,
     lede: "Ready-to-use Instagram Reel and ad ideas for Botox, fillers, facials, laser and seasonal promos",
