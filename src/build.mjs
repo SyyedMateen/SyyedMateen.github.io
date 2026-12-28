@@ -343,8 +343,8 @@ function home() {
   const tools = ["n8n", "ElevenLabs", "HubSpot", "Meta Ads", "Google Ads", "Google Workspace", "Slack", "Telegram", "CapCut", "Shopify", "Figma"];
   const toolList = (hide) => tools.map((t) => `<li${hide ? ' aria-hidden="true"' : ""}>${t}</li>`).join("");
   return `${head({
-    title: "Syed Mateen | CGI Ads, UGC Ads & Content Creation",
-    desc: "Syed Mateen (Syyed Mateen) makes CGI product ads, UGC style video ads and monthly social media content for US brands, med spas and restaurants, plus AI automation.",
+    title: "Syed Mateen | Product Video Ads, CGI & UGC Videos for Brands",
+    desc: "Syed Mateen makes product video ads, CGI product videos and UGC style video ads for skincare, med spa, food and e-commerce brands. No studio, no shoot.",
     pathname: "/", graph
   })}
 ${header("")}
@@ -694,9 +694,9 @@ const services = {
   },
   ads: {
     file: "cgi-ads.html", crumb: "CGI Ads", kicker: "CGI ads and editing",
-    title: "CGI Product Ads & UGC Ads for Brands | Syed Mateen",
-    desc: "CGI product ads, UGC ads and short-form edits by Syed Mateen for skincare, beauty, food and fashion brands. Made for Reels, Shorts and TikTok.",
-    h1: `CGI product ads that <span class="hl">sell the product</span>`,
+    title: "Product Video Ads: CGI & UGC Videos for Brands | Syed Mateen",
+    desc: "Product video ads by Syed Mateen: CGI product videos, UGC style video ads and short-form edits for skincare, beauty, food and fashion brands, made for Reels and TikTok.",
+    h1: `Product video ads that <span class="hl">sell the product</span>`,
     lede: "Studio quality product ads and clean edits for Reels, Shorts and TikTok. No studio and no shoot. Tap any ad to watch it with sound",
     service: "CGI product ads and video editing", og: "cgi-ads",
     answer: "Syed Mateen creates CGI product ads (CGI advertising made without a studio shoot), working as a one-person CGI ad agency, and does short form video editing for Reels, Shorts and TikTok. Each ad is built shot by shot around the product and finished with editing, sound design and captions. No studio and no film shoot.",
@@ -807,9 +807,9 @@ const services = {
   /* ----- UGC ads ----- */
   ugc: {
     file: "ugc-ads.html", crumb: "UGC Ads", parent: ["CGI Ads", "cgi-ads.html"], kicker: "UGC ads",
-    title: "UGC Ads & UGC Style Video Ads for Brands | Syed Mateen",
-    desc: "UGC style video ads by Syed Mateen: talking-to-camera reviews, product demos and story ads for Instagram, TikTok and Meta ads, with hooks, captions and sound.",
-    h1: `UGC ads that <span class="hl">sell</span>, not just talk`,
+    title: "UGC Video Ads for Brands: Reviews, Demos & Story Ads | Syed Mateen",
+    desc: "UGC video ads by Syed Mateen: talking-to-camera reviews, product demos and story ads in UGC style for Instagram, TikTok and Meta ads, with hooks, captions and sound.",
+    h1: `UGC video ads that <span class="hl">sell</span>, not just talk`,
     lede: "Talking-to-camera reviews, product demos and story ads that feel like a friend's recommendation, edited to stop the scroll",
     service: "UGC style video ads and UGC ad editing", serviceType: "UGC ad production", audience: "Ecommerce brands, med spas, fitness and local businesses", og: "cgi-ads", cta: "Want UGC ads for your brand?",
     answer: "A UGC ad (user generated content ad) is a short video that looks like a real person talking about a product on their phone, which is why it feels trustworthy and converts on Instagram, TikTok and Facebook. Syed Mateen makes UGC style video ads and edits creator footage into ads with a hook in the first second, captions for sound-off viewing, the product on screen early and a clear call to action.",

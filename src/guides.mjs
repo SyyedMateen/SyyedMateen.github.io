@@ -66,16 +66,16 @@ export default ({ sec, prose, svcCards, stepList, linkRows, card, esc, arrow, ad
       sec("CGI examples", "CGI ads", `<div class="ads-grid three">${ads.filter((a) => !/ugc/i.test(a.tag)).slice(0, 3).map((w) => `<div class="ad-item">${card(w, "ad")}<p>${esc(w.text)}</p></div>`).join("")}</div>`),
       sec("UGC examples", "UGC style ads", `<div class="ads-grid three">${ads.filter((a) => /ugc/i.test(a.tag)).slice(0, 3).map((w) => `<div class="ad-item">${card(w, "ad")}<p>${esc(w.text)}</p></div>`).join("")}</div>`),
       sec("How to choose", "A simple rule", prose(`<p>If people <strong>don't know your product yet</strong>, lead with CGI to win attention. If people <strong>know it but don't trust it yet</strong>, lead with UGC to build trust. If you can run more than one ad, run both and let the results decide.</p>`)),
-      sec("More", "Related", linkRows([["Guide", "What is a CGI ad?", "what-is-a-cgi-ad.html"], ["UGC", "UGC style video ads", "ugc-ads.html"], ["Beauty", "CGI skincare and beauty ads", "cgi-ads-skincare.html"]]))
+      sec("More", "Related", linkRows([["Guide", "What is a CGI ad?", "what-is-a-cgi-ad.html"], ["UGC", "UGC style video ads", "ugc-ads.html"], ["Skincare", "UGC style video ads for skincare brands", "ugc-video-ads-skincare.html"]]))
     ]
   },
 
   /* ----- guide: med spa reel ideas ----- */
   medspaIdeas: {
     file: "med-spa-instagram-reel-ideas.html", crumb: "Med Spa Reel Ideas", parent: ["CGI Ads", "cgi-ads.html"], kicker: "Guide",
-    title: "20 Med Spa Instagram Reel & Ad Ideas That Book Appointments",
-    desc: "20 Instagram Reel and ad ideas for med spas: Botox, filler, facials, laser and seasonal promos, plus tips to keep ads within Meta's health and beauty ad rules.",
-    h1: `20 med spa <span class="hl">reel ideas</span> that book appointments`,
+    title: "50 Med Spa Instagram Reel Ideas That Book Appointments (2027)",
+    desc: "50 Instagram Reel and ad ideas for med spas: Botox, filler, facials, laser, education, trends and seasonal offers, plus how to keep ads within Meta's beauty ad rules.",
+    h1: `50 med spa <span class="hl">reel ideas</span> that book appointments`,
     lede: "Ready-to-use Instagram Reel and ad ideas for Botox, fillers, facials, laser and seasonal promos",
     service: "Video ads and reels for med spas", serviceType: "Social media content creation", audience: "Med spas and aesthetic clinics in the United States", og: "cgi-ads", cta: "Want these reels made for your med spa?",
     answer: "The best Instagram Reels for med spas show one treatment and one benefit in under 20 seconds, start with a hook in the first second and end with a clear way to book. Strong ideas include treatment explainers, myth-busting, day-in-the-clinic videos, seasonal promos, client questions answered on camera and before and after style stories that don't rely on patient photos. Ads should avoid shaming language and unrealistic promises to stay within Meta's health and beauty ad policies.",
@@ -111,6 +111,42 @@ export default ({ sec, prose, svcCards, stepList, linkRows, card, esc, arrow, ad
         ["19. UGC style review", "A talking-to-camera story about the experience"],
         ["20. CGI product hero", "Your skincare line in a premium CGI scene"]
       ])),
+      sec("Ideas 21 to 30", "Education reels", svcCards([
+        ["21. Botox vs filler", "Side by side: what each one does and where it goes"],
+        ["22. When will I see results?", "A simple timeline for your top three treatments"],
+        ["23. Downtime, honestly", "What day 1, day 3 and day 7 usually look like, illustrated"],
+        ["24. Chemical peel levels", "Light, medium and deep peels explained in 20 seconds"],
+        ["25. Ingredient spotlight", "Retinol, vitamin C or hyaluronic acid: what it does and who it suits"],
+        ["26. Skin myths from TikTok, rated", "Your provider reacts to three viral skin claims"],
+        ["27. Sunscreen reminder", "Why SPF matters after facials, peels and laser"],
+        ["28. Which facial is right for me?", "Match three skin goals to three treatments"],
+        ["29. Prep checklist before your visit", "What to skip and what to bring"],
+        ["30. Membership explained in 15 seconds", "What's included and who it's for"]
+      ])),
+      sec("Ideas 31 to 40", "Engagement and trend reels", svcCards([
+        ["31. Treatment room tour", "Calm, slow pans with soft sound, ASMR style"],
+        ["32. What we use in our facials", "A shelf pull of the products, no hard sell"],
+        ["33. Staff favorite treatments", "Each team member picks one in five seconds"],
+        ["34. POV: your first facial", "First-person walk from check-in to the mirror"],
+        ["35. Treatment menu on a trending sound", "One treatment per beat"],
+        ["36. Reply to a comment with a reel", "Turn a real question into the next video"],
+        ["37. This or that", "Two treatments, viewers vote in the comments"],
+        ["38. Esthetician's morning routine", "Real products, real order, under 30 seconds"],
+        ["39. Ask the provider", "Three questions in 30 seconds"],
+        ["40. Client review quote", "An animated card with a real review, no face needed"]
+      ])),
+      sec("Ideas 41 to 50", "Offer and booking reels", svcCards([
+        ["41. Limited spots this week", "Open slots shown on a calendar graphic"],
+        ["42. Bring a friend", "A referral offer with one clear call to action"],
+        ["43. New treatment launch teaser", "A CGI product or device reveal before launch day"],
+        ["44. Holiday gift cards", "Last-minute gift reel for December"],
+        ["45. Mother's Day package", "A soft, warm reel with one bundled offer"],
+        ["46. Fall skin reset", "Repair summer sun damage with a seasonal package"],
+        ["47. How to book in three taps", "Screen recording of the booking link"],
+        ["48. Open house countdown", "Three-day countdown for an event night"],
+        ["49. Results that last", "How maintenance appointments keep results"],
+        ["50. Thank-you reel", "Year-end thanks to clients, with next year's first offer"]
+      ])),
       sec("Rules", "Keep your ads approved", prose(`<ul class="ticks"><li>No shaming or negative self-image language ("Hate your wrinkles?")</li><li>No promises of exact results</li><li>Be careful with before and after imagery; use before and after style stories instead of patient photos when in doubt</li><li>Prices and claims approved by the clinic</li></ul><p>Meta's policies change, so check the current health and appearance rules before launching paid ads.</p>`)),
       sec("Examples", "Med spa ads", `<div class="ads-grid three">${ads.filter((a) => /med spa/i.test(a.tag)).slice(0, 3).map((w) => `<div class="ad-item">${card(w, "ad")}<p>${esc(w.text)}</p><a class="link-more" href="${w.page}">Watch and details ${arrow}</a></div>`).join("")}</div>`, `<a class="link-more" href="cgi-ads-med-spa.html">Video ads for med spas ${arrow}</a>`)
     ]
@@ -119,8 +155,8 @@ export default ({ sec, prose, svcCards, stepList, linkRows, card, esc, arrow, ad
   /* ----- guide: product video without a photoshoot ----- */
   noShoot: {
     file: "product-video-without-photoshoot.html", crumb: "Product Video Without a Shoot", parent: ["CGI Ads", "cgi-ads.html"], kicker: "Guide",
-    title: "How to Make a Product Video Without a Photoshoot (CGI & UGC)",
-    desc: "How small brands get scroll-stopping product videos without a studio, a crew or shipping products: CGI product ads, UGC style videos and smart editing.",
+    title: "Product Video Without a Photoshoot: 3 Ways That Work (2027)",
+    desc: "How to make a product video without a photoshoot: CGI product videos, UGC style videos and smart editing, what to send, which one fits your goal, with real examples.",
     h1: `Product videos <span class="hl">without a photoshoot</span>`,
     lede: "How small brands get premium product videos for Instagram, TikTok and Amazon without a studio, a crew or shipping a single product",
     service: "Product video production without a shoot", serviceType: "CGI product ad production", audience: "Ecommerce, Shopify and Amazon brands", og: "cgi-ads", cta: "Want a product video without a shoot?",
@@ -130,7 +166,10 @@ export default ({ sec, prose, svcCards, stepList, linkRows, card, esc, arrow, ad
       ["What photos do I need?", "The front, back and sides of the product on a plain background, a sharp photo of the label, and the brand colours. Phone photos in good light are often enough."],
       ["Will the product look real?", "Yes. The digital product is matched to your photos, so the shape, label and colours look like what customers receive."],
       ["Can I use the video on Amazon and Shopify?", "Yes. Product page loops and square versions can be delivered along with vertical Reels and TikToks."],
-      ["How do we work together?", "Over WhatsApp or email: you send photos and the idea, you review drafts, and you get the final files. No calls needed."]
+      ["How do we work together?", "Over WhatsApp or email: you send photos and the idea, you review drafts, and you get the final files. No calls needed."],
+      ["Which option is best for a new product launch?", "A CGI product video. It shows the product in a premium scene that would be expensive to film, and it can be re-cut for every launch ad."],
+      ["Can I make a product video from just one photo?", "One photo is enough for simple motion edits. For a CGI product video, photos of the front, back and sides give a much more realistic result."],
+      ["How many versions should I get?", "At least three hooks or opening shots, so you can test which one stops the scroll in ads."]
     ],
     body: () => [
       sec("Three ways", "No-shoot product video options", svcCards([
@@ -138,9 +177,50 @@ export default ({ sec, prose, svcCards, stepList, linkRows, card, esc, arrow, ad
         ["2. UGC style videos", "Phone-style presenter videos that review or show the product"],
         ["3. Smart editing", "Your existing photos and clips turned into Reels with motion, captions and sound"]
       ])),
+      sec("Which one fits", "Pick by your goal", svcCards([
+        ["Launching a product", "CGI product video: a premium reveal with splashes, light and motion"],
+        ["Need trust and reviews", "UGC style video: a person showing and talking about the product"],
+        ["Tight on time", "Smart editing: your existing photos and clips turned into a Reel"],
+        ["Running paid ads", "CGI hook in the first second, then a UGC style review"],
+        ["Selling on Amazon or Shopify", "Short product loops in square and vertical sizes"],
+        ["Seasonal promos", "Re-cut one CGI scene with new backgrounds and offers"]
+      ])),
+      sec("What to send", "Checklist before you start", prose(`<ul class="ticks"><li>Photos of the front, back and sides of the product on a plain background</li><li>A sharp, straight-on photo of the label</li><li>Your logo and brand colours</li><li>The offer or message the video should end on</li><li>Where it will run: Reels, TikTok, YouTube Shorts, Amazon or Shopify</li></ul>`)),
       sec("Step by step", "How a no-shoot video is made", stepList([["Send photos", "Product photos, label, brand colours and the idea"], ["Review drafts", "First versions with a round of changes"], ["Post", "Final files for Reels, TikTok, Shorts, Shopify and Amazon"]])),
       sec("Examples", "Made without a shoot", `<div class="ads-grid three">${ads.slice(0, 6).map((w) => `<div class="ad-item">${card(w, "ad")}<p>${esc(w.text)}</p><a class="link-more" href="${w.page}">Watch and details ${arrow}</a></div>`).join("")}</div>`),
-      sec("More", "Related", linkRows([["Guide", "What is a CGI ad?", "what-is-a-cgi-ad.html"], ["Compare", "CGI vs UGC ads", "cgi-vs-ugc-ads.html"], ["Beauty", "CGI skincare and beauty ads", "cgi-ads-skincare.html"]]))
+      sec("More", "Related", linkRows([["Guide", "What is a CGI ad?", "what-is-a-cgi-ad.html"], ["Compare", "CGI vs UGC ads", "cgi-vs-ugc-ads.html"], ["Skincare", "UGC style video ads for skincare brands", "ugc-video-ads-skincare.html"]]))
+    ]
+  },
+
+  /* ----- page: UGC style video ads for skincare brands ----- */
+  ugcSkincare: {
+    file: "ugc-video-ads-skincare.html", crumb: "UGC Videos for Skincare", parent: ["CGI Ads", "cgi-ads.html"], kicker: "Skincare UGC",
+    title: "UGC Style Video Ads for Skincare & Beauty Brands | Syed Mateen",
+    desc: "UGC style video ads for skincare and beauty brands: routines, texture close-ups, reviews and problem-to-result stories for TikTok, Reels and Meta ads, made without a shoot.",
+    h1: `UGC style videos for <span class="hl">skincare brands</span>`,
+    lede: "Routine videos, texture close-ups, reviews and problem-to-result stories for TikTok, Instagram Reels and Meta ads",
+    service: "UGC style video ads for skincare brands", serviceType: "UGC ad production", audience: "Skincare, haircare and beauty brands selling online", og: "cgi-ads", cta: "Want UGC style videos for your skincare brand?",
+    answer: "UGC style video ads for skincare brands are short, phone-style videos that show the product being used: a routine, a texture close-up, a review or a problem-to-result story. They work because skincare buyers trust people more than polished ads. Syed Mateen makes UGC style videos for skincare brands without a shoot, and pairs them with CGI product shots for the first-second hook.",
+    vis: () => [...ads.filter((a) => /ugc|skin|hair/i.test(a.tag)), ...ads].slice(0, 3).map((a) => a.poster), visKind: "tall",
+    faq: [
+      ["What kinds of UGC work best for skincare?", "Routine videos, texture and application close-ups, honest reviews, unboxing and problem-to-result stories. Each one shows the product in use, which is what skincare buyers want to see."],
+      ["Do I need to send products?", "No. Clear product photos, the label and your brand colours are enough to start."],
+      ["Can UGC style videos run as Meta ads?", "Yes. They are delivered in 9:16 for Reels and TikTok and in 4:5 for feed ads, with captions for sound-off viewing."],
+      ["Can you make claims like 'clears acne'?", "Only claims your brand can support. Ads avoid medical promises and before-and-after claims that break Meta's beauty ad rules."],
+      ["How do we work together?", "Over WhatsApp or email: you send photos and the brief, review drafts and get the final files. No calls needed."]
+    ],
+    body: () => [
+      sec("Formats", "Skincare UGC formats that sell", svcCards([
+        ["Morning or night routine", "The product in its place in a real routine"],
+        ["Texture close-up", "Serum drops, cream swirls and how it absorbs"],
+        ["Honest review", "Talking to camera: why it works and who it's for"],
+        ["Problem to result", "Dry, dull or oily skin to the result, without shaming"],
+        ["Unboxing", "Packaging, first touch and first use"],
+        ["CGI hook + UGC proof", "A premium CGI shot in the first second, then the review"]
+      ])),
+      sec("How it works", "From product photos to ads", stepList([["Brief", "Product photos, label, brand colours and the message"], ["Drafts", "First versions with a round of changes"], ["Deliver", "9:16 and 4:5 files with captions, ready for TikTok, Reels and Meta ads"]])),
+      sec("Examples", "UGC and skincare ads", `<div class="ads-grid three">${[...ads.filter((a) => /ugc/i.test(a.tag)), ...ads.filter((a) => /skin|hair/i.test(a.tag))].slice(0, 6).map((w) => `<div class="ad-item">${card(w, "ad")}<p>${esc(w.text)}</p><a class="link-more" href="${w.page}">Watch and details ${arrow}</a></div>`).join("")}</div>`),
+      sec("More", "Related", linkRows([["UGC", "UGC video ads for brands", "ugc-ads.html"], ["Beauty", "CGI skincare and beauty ads", "cgi-ads-skincare.html"], ["Compare", "CGI vs UGC ads", "cgi-vs-ugc-ads.html"]]))
     ]
   }
 });
